@@ -1,0 +1,2 @@
+# Let screen-on.sh/screen-off.sh tell the desktop at once that a monitor was added or removed
+ACTION=="change", SUBSYSTEM=="drm", ENV{SYNTH_ARG_TABLETSCREEN}=="1", ENV{HOTPLUG}="1"

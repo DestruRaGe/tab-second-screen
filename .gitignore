@@ -1,0 +1,6 @@
+# Publish only the finished project; everything else here is private notes, logs or other people's code
+/*
+!/.gitignore
+!/README.md
+!/tablet-screen/
+/tablet-screen/monitors-login.xml

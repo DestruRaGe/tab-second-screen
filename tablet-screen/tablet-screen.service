@@ -1,0 +1,8 @@
+[Unit]
+Description=Virtual monitor for the tablet (started and stopped by Sunshine sessions)
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/libexec/tablet-screen/screen-on.sh
+ExecStop=/usr/local/libexec/tablet-screen/screen-off.sh
